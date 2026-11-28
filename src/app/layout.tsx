@@ -130,7 +130,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <meta name="keywords" content="senior product design, UX design, UI design, creative design, art, product designer" />
           <meta name="author" content="Anthony Balsamo" />
           <meta property="og:title" content="Senior Product Designer | Anthony Balsamo" />
-          <meta property="og:description" content="Portfolio showcasing senior product design expertise. Specializing in UX/UI design and interactive experiences." />
+          <meta property="og:description" content="Portfolio showcasing senior product design expertise. Specializing in agentic product building and AI-driven enterprise SaaS workflows." />
           <meta property="og:url" content="https://www.antbalsamo.com" />
           <meta name="twitter:card" content="summary_large_image" />
           <meta name="twitter:title" content="Senior Product Designer | Anthony Balsamo" />
