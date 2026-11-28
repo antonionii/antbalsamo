@@ -119,7 +119,7 @@ const Home = () => {
                 </span>
               </div>
               <img
-                src={theme === "dark" ? "https://i.imgur.com/71KHhPR.png" : "https://i.imgur.com/ItIuUEc.png"}
+                src="/Tony_Profile_Picture_2027.png"
                 alt="picture of me"
                 className="block mx-auto w-[40vw] max-w-[240px] object-center xl:w-[60%] xl:pr-8"
               />
@@ -213,9 +213,9 @@ const Home = () => {
                 </div>
                 <div className="flex-1 flex items-center justify-center min-h-0">
                   <img
-                    src={theme === "dark" ? "https://i.imgur.com/71KHhPR.png" : "https://i.imgur.com/ItIuUEc.png"}
+                    src="/Tony_Profile_Picture_2027.png"
                     alt="picture of me"
-                    className="block w-[40vw] max-w-[240px] object-contain xl:max-w-none xl:max-h-full xl:w-auto"
+                    className="block w-[40vw] max-w-[240px] object-contain xl:max-w-[307px] xl:max-h-full xl:w-auto"
                   />
                 </div>
                 <p className="text-[1.2rem] text-[var(--color-text-secondary)] font-medium font-[family-name:'Roboto_Slab',serif]">

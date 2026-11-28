@@ -57,17 +57,6 @@ const projectCardData: ProjectCard[] = [
     passwordProtected: true,
   },
   {
-    title: "Mingo",
-    image: "https://i.imgur.com/UUYRNC8.gif",
-    text: "A Platforming Space Odyssey.\n",
-    linkTo: "https://antonioni.itch.io/mingo-tech-demo",
-    bubbleText: "Open Project",
-    pageId: "3328b05dcbba4ba7900873e790e145c4",
-    tags: ["Game Dev", "Test Build"],
-    lineBreaks: 2,
-    passwordProtected: false,
-  },
-  {
     title: "Activity Feed",
     image: "https://i.imgur.com/Kp9t8OG.png",
     text: "History log capturing all relevant system and user activity.",

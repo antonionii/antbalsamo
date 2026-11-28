@@ -134,7 +134,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <meta property="og:url" content="https://www.antbalsamo.com" />
           <meta name="twitter:card" content="summary_large_image" />
           <meta name="twitter:title" content="Senior Product Designer | Anthony Balsamo" />
-          <meta name="twitter:description" content="Portfolio showcasing senior product design expertise. Specializing in UX/UI design and interactive experiences." />
+          <meta name="twitter:description" content="Portfolio showcasing senior product design expertise. Specializing in agentic product building and AI-driven enterprise SaaS workflows." />
 
           <Script src="/lottie-player.js" strategy="afterInteractive" />
           <Script
